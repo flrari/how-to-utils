@@ -4,12 +4,9 @@ Knowledge base personale per conservare procedure tecniche, configurazioni e sol
 
 ## Contenuti
 
-### Progetti
-
-- [ATP Sassari Stage — configurazione social login](projects/atp-sassari-stage.md)
-
 ### Social login
 
+- [Configurazione di un nuovo progetto](social-login/configuration.md)
 - [Sign in with Apple](social-login/apple.md)
 - [Google Sign-In](social-login/google.md)
 - [Facebook Login](social-login/facebook.md)
