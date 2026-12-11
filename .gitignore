@@ -1,0 +1,23 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.keystore
+*.jks
+
+# Operating systems and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Temporary files
+*.log
+tmp/
+.tmp/
+
